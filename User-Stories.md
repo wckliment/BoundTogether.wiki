@@ -11,7 +11,7 @@
 
 ## Search and Browser Books
 - As a user, I want to search for books by title, author, or genre, so that I can find books that interest me.
-- As a user, I want to view details of books in other users' libraries, so that I can decide if I want to request an exchange.
+- As a user, I want to view books in other users' libraries, so that I can decide if I want to request an exchange.
 
 ## Exchange Requests (CRUD)
 - As a user, I want to create an exchange request for a book, so that I can borrow or lend books.
