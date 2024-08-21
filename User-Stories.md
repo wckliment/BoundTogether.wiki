@@ -9,7 +9,7 @@
 - As a user, I want to edit details of a book in my library, so that I can update the information if needed.
 - As a user, I want to delete books from my library, so that I can remove books I no longer have or want.
 
-## Search and Browser Books
+## Search and Browse Books
 - As a user, I want to search for books by title, author, or genre, so that I can find books that interest me.
 - As a user, I want to view books in other users' libraries, so that I can decide if I want to request an exchange.
 
