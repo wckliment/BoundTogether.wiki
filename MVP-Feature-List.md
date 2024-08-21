@@ -8,4 +8,4 @@
 
  **Exchange Requests(CRUD)**: Users can create, view, update, and delete exchange requests.
 
- ** User Reviews and Ratings**: Users can leave and view reviews and ratings after an exchange is completed.
+ **User Reviews and Ratings**: Users can leave and view reviews and ratings after an exchange is completed.
