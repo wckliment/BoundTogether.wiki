@@ -1,2 +1,3 @@
 
-![BoundTogetherDBSchema](https://github.com/user-attachments/assets/d04af0f4-7dd6-411e-a8e8-3ffcd51df897)
+
+![DB Schema](https://github.com/user-attachments/assets/3246aa1c-5de6-4167-9d9b-96c58e649ee8)
